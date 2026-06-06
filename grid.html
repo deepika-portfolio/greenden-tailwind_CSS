@@ -1,0 +1,95 @@
+<style>
+    body {
+        margin: 0;
+    }
+
+    .container {
+        background-color: #C4ECF9;
+        min-height: 300px;
+        display: grid;
+    }
+
+    .header {
+        background-color: #03BFB2;
+        text-align: center;
+        color: white;
+        padding: 10px;
+        margin-top: 20px;
+    }
+
+    .main-container {
+        display: grid;
+        grid-template-columns: 1fr 3fr;
+    }
+
+    .one {
+        background-color: #6EDA6D;
+        color: white;
+        padding: 40px;
+        margin: 20px;
+    }
+
+    .two {
+        background-color: #FBB04D;
+        color: white;
+        padding: 40px;
+        margin: 30px;
+        display: grid;
+        align-items: center;
+        text-align: center;
+        justify-content: space-between;
+    }
+
+    .article-images {
+        background-color: #FED24D;
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 10px;
+        padding: 10px;
+        margin-top: 10px;
+    }
+
+    .image-box {
+        background-color: rgba(255, 255, 255, 0.3);
+        text-align: center;
+        padding: 15px;
+        border: 1px dashed white;
+    }
+
+    .footer {
+        background-color: #03BFB2;
+        text-align: center;
+        color: white;
+        padding: 10px;
+        margin-bottom: 20px;
+    }
+</style>
+
+
+<section class="container">
+    <div class="header">
+        <h4>Header</h4>
+    </div>
+
+    <div class="main-container">
+        <div class="one">
+            <h4>Aside</h4>
+        </div>
+
+        <div class="two">
+            <h4>Article</h4>
+
+            <div class="article-images">
+                <div class="image-box">Image 1</div>
+                <div class="image-box">Image 2</div>
+                <div class="image-box">Image 3</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">Footer</div>
+</section>
+
+</body>
+
+</html>
